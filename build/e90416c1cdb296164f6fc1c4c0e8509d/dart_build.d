@@ -1,0 +1,1 @@
+ /Users/nazimbaya/pharmakode/admin_pharmacie/build/e90416c1cdb296164f6fc1c4c0e8509d/dart_build_result.json:  /Users/nazimbaya/development/flutter/bin/cache/dart-sdk/version /Users/nazimbaya/pharmakode/admin_pharmacie/.dart_tool/package_config.json /Users/nazimbaya/pharmakode/admin_pharmacie/pubspec.yaml
