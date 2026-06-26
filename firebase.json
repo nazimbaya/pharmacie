@@ -1,0 +1,69 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "forum-fd15c",
+          "appId": "1:70860820399:android:4a05097a16a54d3820e95a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "forum-fd15c",
+          "appId": "1:70860820399:ios:fb13f8f9e093f7c220e95a",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "forum-fd15c",
+          "appId": "1:70860820399:ios:fb13f8f9e093f7c220e95a",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "forum-fd15c",
+          "configurations": {
+            "android": "1:70860820399:android:4a05097a16a54d3820e95a",
+            "ios": "1:70860820399:ios:fb13f8f9e093f7c220e95a",
+            "macos": "1:70860820399:ios:fb13f8f9e093f7c220e95a",
+            "web": "1:70860820399:web:1718887216a61c8120e95a",
+            "windows": "1:70860820399:web:e29eeac822dc7fce20e95a"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

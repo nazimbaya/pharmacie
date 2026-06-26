@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de confidentialité</title>
+    <style>
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            color: #000000; /* Noir pur */
+            line-height: 1.6;
+            max-width: 700px; /* Largeur de lecture confortable */
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Header */
+        header {
+            margin-bottom: 50px;
+        }
+
+        .logo {
+            height: 40px; /* Taille discrète */
+            display: block;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 0 5px 0;
+            letter-spacing: -0.5px;
+        }
+
+        .meta {
+            font-size: 13px;
+            color: #666;
+        }
+
+        /* Contenu */
+        h2 {
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase; /* Style minimaliste */
+            letter-spacing: 1px;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #eee; /* Séparateur très fin */
+            padding-bottom: 5px;
+        }
+
+        p, li {
+            font-size: 14px;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        code {
+            font-family: Consolas, monospace;
+            background-color: #f4f4f4;
+            padding: 2px 4px;
+            font-size: 12px;
+            border-radius: 3px;
+        }
+
+        a {
+            color: #000;
+            text-decoration: underline;
+        }
+
+        a:hover {
+            text-decoration: none;
+            opacity: 0.7;
+        }
+
+        .contact-block {
+            margin-bottom: 20px;
+        }
+        
+        .contact-block strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        footer {
+            margin-top: 60px;
+            font-size: 12px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.svg" alt="Logo" class="logo">
+        <h1>Politique de confidentialité - Kapsul Tech</h1>
+        <div class="meta">Dernière mise à jour : 14 Janvier 2026</div>
+    </header>
+
+    <main>
+        <section>
+            <h2>1. Édition et propriété intellectuelle</h2>
+            <p>
+                L'application <strong>Kapsul Tech</strong> (ci-après "le Logiciel") est la propriété intellectuelle exclusive de l'entreprise <strong>Pharmakode</strong> (ci-après "l'Éditeur"). Pharmakode conserve l'intégralité des droits d'auteur et droits sur le code source. Aucune cession de propriété n'est accordée via l'utilisation de ce logiciel.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Distribution et commercialisation</h2>
+            <p>
+                Le logiciel est commercialisé et distribué par <strong>KA-CPM Consulting</strong> (ci-après "le Distributeur") dans le cadre d'une solution intégrée pour bornes interactives destinées aux officines pharmaceutiques. L'utilisation du Logiciel est soumise à l'acquisition d'une licence d'utilisation auprès du Distributeur.
+            </p>
+        </section>
+
+        <section>
+            <h2>3. Données collectées et stockage</h2>
+            <ul>
+                <li><strong>Utilisateurs finaux (patients) :</strong> L'utilisation de la borne est strictement anonyme. Le Logiciel ne collecte, ne transmet et ne stocke aucune donnée personnelle identifiant les patients (ni nom, ni image, ni coordonnées).</li>
+                <li><strong>Données locales (mise en cache) :</strong> Le Logiciel utilise le stockage interne de l'appareil (via les bibliothèques <code>shared_preferences</code> et <code>cached_network_image</code>) pour sauvegarder localement les paramètres de configuration (ID de la borne) et les images des produits afin d'optimiser la rapidité d'affichage et réduire la consommation de données.</li>
+                <li><strong>Base de données (cloud) :</strong> Les informations relatives au catalogue produits (noms, prix, descriptions) sont synchronisées en temps réel avec nos serveurs sécurisés hébergés par Google Firebase (Cloud Firestore & Storage).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Services tiers</h2>
+            <p>
+                Pour assurer son fonctionnement, le Logiciel intègre les services tiers de confiance suivants, qui possèdent leurs propres politiques de confidentialité :
+            </p>
+            <ul>
+                <li><strong>Google Firebase :</strong> Hébergement de base de données et stockage des médias.</li>
+                <li><strong>Google Fonts :</strong> Chargement des polices d'écriture.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>5. Permissions Requises</h2>
+            <p>Le Logiciel requiert les autorisations techniques suivantes sur le terminal Android :</p>
+            <ul>
+                <li><strong>Accès internet (full network access) :</strong> Indispensable pour communiquer avec la base de données Firebase et télécharger les images produits.</li>
+                <li><strong>Empêcher la veille (wakelock) :</strong> Via la bibliothèque <code>wakelock_plus</code>, cette permission permet de maintenir l'écran de la borne allumé durant les heures d'ouverture (mode Kiosque).</li>
+                <li><strong>Démarrage (boot completed) :</strong> Permet à l'application de se lancer automatiquement en cas de redémarrage de la borne.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>6. Limitation de responsabilité</h2>
+            <ul>
+                <li><strong>L'Éditeur (Pharmakode)</strong> est responsable du bon fonctionnement logiciel, de la sécurité du code et des mises à jour correctives.</li>
+                <li><strong>Le Distributeur (KA-CPM Consulting)</strong> est responsable de la commercialisation, de la fourniture du matériel (bornes), de l'installation physique et de la relation commerciale avec la pharmacie.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>7. Contacts</h2>
+            <p>Pour toute demande, veuillez vous référer à l'interlocuteur concerné :</p>
+
+            <div class="contact-block">
+                <strong>Support commercial (votre vendeur) :</strong>
+                KA-CPM Consulting<br>
+                Email : <a href="mailto:contact@ka-cpm.com">contact@ka-cpm.com</a><br>
+                Site web : <a href="https://ka-cpm.com">https://ka-cpm.com</a>
+            </div>
+
+            <div class="contact-block">
+                <strong>Éditeur du logiciel & propriété intellectuelle :</strong>
+                Pharmakode<br>
+                Email : <a href="mailto:contact@pharmakode.dz">contact@pharmakode.dz</a><br>
+                Site web : <a href="https://pharmakode.dz">https://pharmakode.dz</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Pharmakode
+    </footer>
+
+</body>
+</html>
